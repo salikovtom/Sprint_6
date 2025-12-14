@@ -69,6 +69,10 @@ public class MainPage {
         driver.findElement(question).click();
     }
 
+    public String getQuestionText(int index) {
+        return driver.findElement(questionByIndex(index)).getText();
+    }
+
     public String getAnswerText(int index) {
         return driver.findElement(answerByIndex(index)).getText();
     }
